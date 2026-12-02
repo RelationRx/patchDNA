@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "patchdna"
+version = "0.1.0"
+description = "patchDNA"
+readme = "README.md"
+license = "BSD-3-Clause"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+dependencies = [
+    "transformers>=4.50,<6",
+    "huggingface_hub",
+    "safetensors",
+    "numpy",
+    "pyBigWig",
+    "datasets",
+    "lightning",
+    "torchmetrics",
+    "torch==2.6.0",
+    "xformers==0.0.29.post3",
+    "ipykernel",
+    "setuptools",
+    "ipywidgets",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
