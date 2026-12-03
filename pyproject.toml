@@ -19,7 +19,7 @@ dependencies = [
     "datasets",
     "lightning",
     "torchmetrics",
-    "torch==2.6.0",
+    "torch==2.13.0",
     "xformers==0.0.29.post3",
     "ipykernel",
     "setuptools",
